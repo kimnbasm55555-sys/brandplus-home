@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://brandplus.co.kr/sitemap.xml

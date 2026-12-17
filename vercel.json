@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/", "has": [{ "type": "host", "value": "brandplus.co.kr" }], "destination": "/company.html" },
+    { "source": "/", "has": [{ "type": "host", "value": "www.brandplus.co.kr" }], "destination": "/company.html" },
+    { "source": "/", "destination": "/brandnote.html" },
+    { "source": "/index.html", "destination": "/brandnote.html" },
+    { "source": "/brandnote", "destination": "/brandnote.html" }
+  ]
+}
